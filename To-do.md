@@ -5,6 +5,7 @@
 1. Colocar 'não' como padrão para os sim/nãos da tela de falecido
 1. Botão voltar não está funcionando
 1. Mudar as rotas para dar fetch (tirar a id do endereço)
+1. Fazer uma tela de erro bonitinha
 
 -------
 
