@@ -31,7 +31,7 @@
 1. Nº benefício
 1. Dados dos pais -> Filiação
 1. Nome "ignora" nos pais ou checkbox ignora
-1. Falecido, não asalvar os campos de info
+1. Falecido, não salvar os campos de info
 1. Endereço dos pais
 1. Tab final leva pro botão
 1. Mudar ordem da data
