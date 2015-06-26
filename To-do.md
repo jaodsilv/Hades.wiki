@@ -34,7 +34,7 @@
 1. Endereço dos pais
 1. Tab final leva pro botão
 1. Mudar ordem da data
-1. PROAIM - 9 ou 0 dígitos
+1. PROAIM - 8 ou 9 dígitos
 1. CRM - Busca
 1. **_Datas:_** saída de óbito está sem futuro
 1. Hora **_prevista_** para sepultamento
