@@ -16,6 +16,13 @@
 
 -----------
 
+**Filtro**
+
+1. O footer sobrepõe a caixa de seleção quando resolução é baixa
+
+-----------
+
+
 **Contratante**
 
 1. RG -> órgão emissor
