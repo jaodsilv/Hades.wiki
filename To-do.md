@@ -41,9 +41,9 @@
 1. ~~Verificar CPF válido~~
 2. ~~Typo {masculino}~~
 3. ~~CEP - Buscar dados dos correios~~
-4. Campo IA opção ignorar
-4. Travar campo idade
-5. Nº benefício (travar se a opção "não" for selecionada)
+4. ~~Campo IA opção ignorar~~
+4. ~~Travar campo idade~~
+5. Nº benefício (travar se a opção "não" for selecionada)*(doing)
 6. ~~Dados dos pais -> Filiação~~
 7. Nome "ignora" nos pais ou checkbox ignora, para ignorar o nome caso necessario
 8. Falecido, não salvar os campos de info, se os pais forem falecidos (ele já trava, mas queremos não salvar se já tiver algo escrito)
