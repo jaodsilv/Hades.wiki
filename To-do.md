@@ -2,7 +2,7 @@
 
 1. Arrumar o menu para emissão de notas não quebrar (arrumar o fluxo/barra de progresso)
 2. Refatoração: Falecido e Contratante devem ser Pessoas
-3. Colocar 'não' como padrão para os sim/nãos da tela de falecido
+3. ~~Colocar 'não' como padrão para os sim/nãos da tela de falecido~~
 4. Botão voltar não está funcionando
 5. Botão cancelar não está funcionando
 6. Mudar as rotas para dar fetch (tirar a id do endereço)
@@ -31,8 +31,8 @@
 4. Validar cpf -> temos função para o front, **__falta para o back__**
 5. ~~A rotina que busca a pessoa pelo cpf não está funcionando; arrumar~~
 6. Fazer o registro da pessoa que for buscado no banco ser atualizado (não pode inserir um novo) – uma pessoa pode mudar o nome (ou seja, um CPF pode ter o nome associado alterado)
-7. Fazer questionamento quanto a e-mail
-8. Transformar primeiras letras de campos em maiúsculas
+7. Fazer questionamento quanto a e-mail (checkbox "tem e-mail")
+8. Transformar primeiras letras de campos em maiúsculas (Automaticamente)
 
 -----------
 
@@ -42,17 +42,18 @@
 2. ~~Typo {masculino}~~
 3. ~~CEP - Buscar dados dos correios~~
 4. Campo IA opção ignorar
-5. Nº benefício
+4. Travar campo idade
+5. Nº benefício (travar se a opção "não" for selecionada)
 6. ~~Dados dos pais -> Filiação~~
 7. Nome "ignora" nos pais ou checkbox ignora, para ignorar o nome caso necessario
-8. Falecido, não salvar os campos de info
-9. Endereço dos pais
-10. Tab final leva pro botão
-11. Mudar ordem da data
+8. Falecido, não salvar os campos de info, se os pais forem falecidos (ele já trava, mas queremos não salvar se já tiver algo escrito)
+9. Endereço dos pais (precisa adicionar os campos se o cliente quiser mesmo)
+10. Tab final leva pro botão (esta levando para o cancelar)
+11. ~~Mudar ordem da data~~
 12. PROAIM - 8 ou 9 dígitos
 13. CRM - Busca
-14. **_Datas:_** saída de óbito está sem futuro
-15. Hora **_prevista_** para sepultamento
+14. ~~**_Datas:_** saída de óbito está sem futuro~~
+15. ~~Hora **_prevista_** para sepultamento~~
 
 -----------------
 
