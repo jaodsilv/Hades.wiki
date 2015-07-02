@@ -39,12 +39,12 @@
 **Cadastro de falecido / Dados Óbito**
 
 1. ~~Verificar CPF válido~~
-2. Typo {masculino}
+2. ~~Typo {masculino}~~
 3. ~~CEP - Buscar dados dos correios~~
 4. Campo IA opção ignorar
 5. Nº benefício
-6. Dados dos pais -> Filiação
-7. Nome "ignora" nos pais ou checkbox ignora
+6. ~~Dados dos pais -> Filiação~~
+7. Nome "ignora" nos pais ou checkbox ignora, para ignorar o nome caso necessario
 8. Falecido, não salvar os campos de info
 9. Endereço dos pais
 10. Tab final leva pro botão
